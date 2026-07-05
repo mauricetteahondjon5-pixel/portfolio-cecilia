@@ -1,3 +1,5 @@
+document.addEventListener('DOMContentLoaded', function() {
+
 // ========== TYPED TEXT ==========
 const typedTextSpan = document.querySelector('.typed-text');
 if (typedTextSpan) {
@@ -73,18 +75,22 @@ if (navLinks) {
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      if (entry.target.classList && entry.target.classList.contains("skill-card")) {
-        const progressBar = entry.target.querySelector(".skill-progress");
-        if (progressBar && !progressBar.style.width) {
-          const widthVal = progressBar.getAttribute("data-width");
-          if (widthVal) progressBar.style.width = widthVal + "%";
-        }
-      }
+      revealElement(entry.target);
       observer.unobserve(entry.target);
     }
   });
 }, { threshold: 0.2 });
+
+function revealElement(element) {
+  element.classList.add("visible");
+  if (element.classList && element.classList.contains("skill-card")) {
+    const progressBar = element.querySelector(".skill-progress");
+    if (progressBar && !progressBar.style.width) {
+      const widthVal = progressBar.getAttribute("data-width");
+      if (widthVal) progressBar.style.width = widthVal + "%";
+    }
+  }
+}
 
 function refreshRevealElements() {
   observer.disconnect();
@@ -94,11 +100,18 @@ function refreshRevealElements() {
     if (progressBar) {
       progressBar.removeAttribute("style");
     }
-    observer.observe(el);
+
+    const shouldRevealImmediately = window.innerWidth <= 768 || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (shouldRevealImmediately) {
+      revealElement(el);
+    } else {
+      observer.observe(el);
+    }
   });
 }
 
 refreshRevealElements();
+window.addEventListener('resize', refreshRevealElements);
 
 // ========== MODAL CV ==========
 const modal = document.getElementById("cvModal");
@@ -129,9 +142,7 @@ window.addEventListener("click", (e) => {
 });
 
 // ========== REDIRECTION VERS PAGES DE DÉTAILS ==========
-// Écouter les clics sur les boutons "Voir le projet" et les cartes
 function setupProjectListeners() {
-  // Boutons "Voir le projet"
   const viewButtons = document.querySelectorAll('.view-details-btn');
   viewButtons.forEach(btn => {
     btn.addEventListener('click', (e) => {
@@ -143,11 +154,9 @@ function setupProjectListeners() {
     });
   });
 
-  // Cliquer sur la carte entière (sauf si on clique sur le bouton)
   const projectCards = document.querySelectorAll('.project-card');
   projectCards.forEach(card => {
     card.addEventListener('click', (e) => {
-      // Ne pas rediriger si on clique sur le bouton
       if (e.target.closest('.view-details-btn')) return;
       const projectId = card.getAttribute('data-project-id');
       if (projectId) {
@@ -178,62 +187,50 @@ if (profileImg) {
     }, 800);
   }, 2500);
 }
-// ========== GESTION DU PARAMÈTRE URL POUR REDIRIGER VERS PROJETS ==========
+
+// ========== GESTION DU PARAMÈTRE URL ==========
 function getUrlParameter(name) {
   const urlParams = new URLSearchParams(window.location.search);
   return urlParams.get(name);
 }
 
-// Vérifier si on vient d'une page projet
 const pageParam = getUrlParameter('page');
 if (pageParam === 'projects') {
-  // Attendre que la page soit chargée puis afficher la section projets
   setTimeout(() => {
     showPage("projects");
-    // Nettoyer l'URL sans recharger la page
     const newUrl = window.location.pathname;
     window.history.pushState({}, '', newUrl);
   }, 100);
 }
+
 // ========== INITIALISATION ==========
 showPage("home");
 setupProjectListeners();
 
-// ===== MENU TÉLÉPHONE (WhatsApp / Appel) =====
-document.addEventListener('DOMContentLoaded', function() {
-  const phoneCard = document.getElementById('phoneCard');
-  const phoneActions = document.getElementById('phoneActions');
-  const phoneToggle = document.getElementById('phoneToggle');
+// ===== MENU TÉLÉPHONE =====
+const phoneCard = document.getElementById('phoneCard');
+const phoneActions = document.getElementById('phoneActions');
+const phoneToggle = document.getElementById('phoneToggle');
 
-  if (phoneCard && phoneActions) {
-    phoneCard.addEventListener('click', function(e) {
-      // Empêche la propagation pour ne pas fermer immédiatement
-      e.stopPropagation();
-      
-      // Toggle du menu
-      phoneActions.classList.toggle('open');
-      
-      // Change la flèche
+if (phoneCard && phoneActions) {
+  phoneCard.addEventListener('click', function(e) {
+    e.stopPropagation();
+    phoneActions.classList.toggle('open');
+    const icon = phoneToggle.querySelector('i');
+    if (phoneActions.classList.contains('open')) {
+      icon.className = 'fas fa-chevron-up';
+    } else {
+      icon.className = 'fas fa-chevron-down';
+    }
+  });
+
+  document.addEventListener('click', function(e) {
+    if (!phoneCard.contains(e.target) && !phoneActions.contains(e.target)) {
+      phoneActions.classList.remove('open');
       const icon = phoneToggle.querySelector('i');
-      if (phoneActions.classList.contains('open')) {
-        icon.className = 'fas fa-chevron-up';
-      } else {
-        icon.className = 'fas fa-chevron-down';
-      }
-    });
-
-    // Fermer le menu si on clique ailleurs
-    document.addEventListener('click', function(e) {
-      if (!phoneCard.contains(e.target) && !phoneActions.contains(e.target)) {
-        phoneActions.classList.remove('open');
-        const icon = phoneToggle.querySelector('i');
-        icon.className = 'fas fa-chevron-down';
-      }
-    });
-  }
-});
-
-// Dans script.js, ajouter :
-if (projectId === 'graphisme') {
-  window.location.href = 'creatif.html';
+      icon.className = 'fas fa-chevron-down';
+    }
+  });
 }
+
+}); // FIN DE DOMContentLoaded

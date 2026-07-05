@@ -304,6 +304,7 @@ body.nav-open {
 
 .page.active-page {
   display: block;
+  min-height: 100vh;
 }
 
 @keyframes fadePage {
