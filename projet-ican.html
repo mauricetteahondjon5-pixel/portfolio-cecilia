@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICAN | Cecilia Ahondjon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .detail-page { padding-top: 100px; min-height: 100vh; background: radial-gradient(circle at 20% 30%, #0a0a0a, #000000); }
+    .detail-container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    .back-home-btn { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,26,26,0.2); color: white; padding: 0.7rem 1.5rem; border-radius: 40px; text-decoration: none; margin-bottom: 2rem; border: 1px solid rgba(255,26,26,0.4); transition: all 0.3s; font-weight: 500; }
+    .back-home-btn:hover { background: var(--neon-red); color: black; transform: translateX(-5px); }
+    .detail-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 3rem; background: rgba(10,10,15,0.6); border-radius: 40px; padding: 2rem; border: 1px solid rgba(255,26,26,0.3); backdrop-filter: blur(10px); }
+    .detail-hero img { width: 100%; border-radius: 30px; object-fit: cover; border: 2px solid var(--neon-red); box-shadow: 0 0 30px rgba(255,26,26,0.3); }
+    .detail-title h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .detail-title h1 i { color: var(--neon-red); margin-right: 10px; }
+    .detail-title p { color: #ccc; line-height: 1.6; }
+    .detail-tags { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.5rem 0; }
+    .detail-tags span { background: rgba(255,26,26,0.2); padding: 0.4rem 1rem; border-radius: 30px; font-size: 0.8rem; border: 1px solid rgba(255,26,26,0.4); }
+    .detail-section { background: rgba(10,10,15,0.5); border-radius: 30px; padding: 2rem; margin-bottom: 2rem; border: 1px solid rgba(255,26,26,0.2); }
+    .detail-section h2 { color: var(--neon-red); margin-bottom: 1.5rem; font-size: 1.5rem; display: flex; align-items: center; gap: 10px; }
+    .detail-section p, .detail-section li { color: #ddd; line-height: 1.6; }
+    .detail-section ul { list-style: none; padding-left: 0; }
+    .detail-section li { padding: 0.5rem 0; padding-left: 1.5rem; position: relative; }
+    .detail-section li::before { content: "▹"; position: absolute; left: 0; color: var(--neon-red); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
+    .gallery-grid img { width: 100%; border-radius: 20px; border: 1px solid rgba(255,26,26,0.3); transition: all 0.3s; }
+    .gallery-grid img:hover { transform: scale(1.02); border-color: var(--neon-red); }
+    @media (max-width: 768px) { .detail-hero { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">CECILIA<span class="logo-accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#projects">Projets</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="detail-page">
+  <div class="detail-container">
+    <a href="javascript:void(0)" class="back-home-btn" id="backToProjectsBtn"><i class="fas fa-arrow-left"></i> Retour aux projets</a>
+
+    <div class="detail-hero">
+      <img src="images/projets/ICAN (Direction Artistique  Rétro-Gaming)/12.jpg" alt="ICAN gaming">
+      <div class="detail-title">
+        <h1><i class="fas fa-gamepad"></i> ICAN — Audit & Direction artistique gaming</h1>
+        <p>Réaliser un audit complet et repenser la direction artistique d’un projet lié à l’univers gaming et à la communauté des joueurs.</p>
+        <div class="detail-tags">
+          <span><i class="fas fa-palette"></i> Branding</span>
+          <span><i class="fas fa-mouse"></i> UX/UI</span>
+          <span><i class="fas fa-gamepad"></i> Gaming</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-info-circle"></i> Contexte</h2>
+      <p>L’objectif était d’analyser les tendances du secteur, détecter les opportunités graphiques et concevoir une identité visuelle immersive et cohérente avec les codes de la communauté gaming.</p>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-tasks"></i> Ce que j'ai fait</h2>
+      <ul>
+        <li>Analyse concurrentielle approfondie et audit d’image de marque</li>
+        <li>Définition d’un nouveau positionnement stratégique</li>
+        <li>Création d’une charte graphique complète avec moodboards, typographies et palettes</li>
+        <li>Déclinaison de la direction artistique sur plusieurs supports digitaux</li>
+        <li>Proposition d’expériences UX/UI cohérentes pour interfaces et communautés</li>
+      </ul>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-tools"></i> Outils utilisés</h2>
+      <div class="detail-tags">
+        <span><i class="fab fa-figma"></i> Figma</span>
+        <span><i class="fas fa-robot"></i> Gemini</span>
+        <span><i class="fab fa-pinterest"></i> Pinterest</span>
+        <span><i class="fas fa-comments"></i> ChatGPT</span>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-images"></i> Galerie</h2>
+      <div class="gallery-grid">
+        <a href="images/projets/ICAN (Direction Artistique  Rétro-Gaming)/4.jpg" target="_blank"><img src="images/projets/ICAN (Direction Artistique  Rétro-Gaming)/4.jpg" alt="ICAN concept 1"></a>
+        <a href="images/projets/ICAN (Direction Artistique  Rétro-Gaming)/9.jpg" target="_blank"><img src="images/projets/ICAN (Direction Artistique  Rétro-Gaming)/9.jpg" alt="ICAN concept 2"></a>
+        <a href="images/projets/ICAN (Direction Artistique  Rétro-Gaming)/10.jpg" target="_blank"><img src="images/projets/ICAN (Direction Artistique  Rétro-Gaming)/10.jpg" alt="ICAN concept 3"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer data-reveal><p>Cecilia Ahondjon</p></footer>
+<script>
+  const backBtn = document.getElementById('backToProjectsBtn');
+  if(backBtn) {
+    backBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.location.href = 'index.html?page=projects';
+    });
+  }
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

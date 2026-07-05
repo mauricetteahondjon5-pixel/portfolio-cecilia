@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campagne campagne de communication | Cecilia Ahondjon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .detail-page {
+      padding-top: 100px;
+      min-height: 100vh;
+      background: radial-gradient(circle at 20% 30%, #0a0a0a, #000000);
+    }
+    .detail-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    .back-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,26,26,0.2);
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border-radius: 40px;
+      text-decoration: none;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,26,26,0.4);
+      transition: all 0.3s;
+      font-weight: 500;
+    }
+    .back-home-btn:hover {
+      background: var(--neon-red);
+      color: black;
+      transform: translateX(-5px);
+    }
+    .detail-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+      background: rgba(10,10,15,0.6);
+      border-radius: 40px;
+      padding: 2rem;
+      border: 1px solid rgba(255,26,26,0.3);
+      backdrop-filter: blur(10px);
+    }
+    .detail-hero img {
+      width: 100%;
+      border-radius: 30px;
+      object-fit: cover;
+      border: 2px solid var(--neon-red);
+      box-shadow: 0 0 30px rgba(255,26,26,0.3);
+    }
+    .detail-title h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .detail-title h1 i {
+      color: var(--neon-red);
+      margin-right: 10px;
+    }
+    .detail-title p {
+      color: #ccc;
+      line-height: 1.6;
+    }
+    .detail-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1.5rem 0;
+    }
+    .detail-tags span {
+      background: rgba(255,26,26,0.2);
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      border: 1px solid rgba(255,26,26,0.4);
+    }
+    .detail-section {
+      background: rgba(10,10,15,0.5);
+      border-radius: 30px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,26,26,0.2);
+      transition: transform 0.3s;
+    }
+    .detail-section:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255,26,26,0.5);
+    }
+    .detail-section h2 {
+      color: var(--neon-red);
+      margin-bottom: 1.5rem;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .detail-section h2 i {
+      font-size: 1.3rem;
+    }
+    .detail-section p {
+      line-height: 1.6;
+      color: #ddd;
+    }
+    .detail-section ul, .detail-section .mission-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    .detail-section li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+      color: #ddd;
+    }
+    .detail-section li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--neon-red);
+    }
+    .stats-detail {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .stat-detail-card {
+      background: linear-gradient(135deg, rgba(255,26,26,0.15), rgba(0,0,0,0.5));
+      border-radius: 20px;
+      padding: 1.5rem;
+      text-align: center;
+      border: 1px solid rgba(255,26,26,0.3);
+      transition: all 0.3s;
+    }
+    .stat-detail-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--neon-red);
+    }
+    .stat-detail-card .stat-number {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--neon-red);
+    }
+    .stat-detail-card .stat-label {
+      font-size: 0.8rem;
+      color: #aaa;
+      margin-top: 0.3rem;
+    }
+    .budget-breakdown {
+      background: rgba(0,0,0,0.5);
+      border-radius: 20px;
+      padding: 1.5rem;
+      margin-top: 1rem;
+    }
+    .budget-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid rgba(255,26,26,0.2);
+    }
+    .budget-item:last-child {
+      border-bottom: none;
+    }
+    .influencer-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .influencer-badge {
+      background: rgba(255,26,26,0.15);
+      padding: 0.5rem 1rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      border: 1px solid rgba(255,26,26,0.3);
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .kpi-card {
+      background: rgba(0,0,0,0.4);
+      padding: 1rem;
+      border-radius: 15px;
+      text-align: center;
+    }
+    .kpi-card .kpi-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--neon-red);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 20px;
+      border: 1px solid rgba(255,26,26,0.3);
+      transition: all 0.3s;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.02);
+      border-color: var(--neon-red);
+    }
+    @media (max-width: 900px) {
+      .stats-detail {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 768px) {
+      .detail-hero {
+        grid-template-columns: 1fr;
+      }
+      .stats-detail {
+        grid-template-columns: 1fr;
+      }
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">CECILIA<span class="logo-accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#about">À propos</a></li>
+      <li><a href="index.html#skills">Compétences</a></li>
+      <li><a href="index.html#projects">Projets</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="detail-page">
+  <div class="detail-container">
+    <a href="javascript:void(0)" class="back-home-btn" id="backToProjectsBtn">
+  <i class="fas fa-arrow-left"></i> Retour aux projets
+</a>
+
+    <div class="detail-hero">
+      <img src="images/projets/campagne de communication/reseaux.jpg" alt="Campagne campagne de communication" onerror="this.src='https://placehold.co/600x400/1a1a1a/ff1a1a?text=campagne de communication+Campaign'">
+      <div class="detail-title">
+        <h1><i class="fas fa-gem"></i> Campagne lancement campagne de communication</h1>
+        <p>Stratégie événementielle complète pour le lancement d'une marque de bijoux artisanaux avec pop-up store au Marais, influenceurs et budget maîtrisé.</p>
+        <div class="detail-tags">
+          <span><i class="fas fa-calendar-alt"></i> 7 jours</span>
+          <span><i class="fas fa-map-marker-alt"></i> Galerie Saint-Joseph</span>
+          <span><i class="fas fa-euro-sign"></i> 16 050€</span>
+          <span><i class="fas fa-star"></i> Luxe artisanal</span>
+        </div>
+      </div>
+    </div>
+
+    
+
+    <div class="detail-section">
+      <h2><i class="fas fa-info-circle"></i> Contexte du projet</h2>
+      <p><strong>campagne de communication</strong> est une marque de bijoux artisanaux créée dans le cadre d'un projet académique en groupe. Notre mission était de concevoir le lancement complet de la marque, de la stratégie événementielle à la mise en œuvre opérationnelle, en passant par la communication et le suivi des performances.</p>
+      <p style="margin-top: 1rem;">L'objectif était de créer un événement mémorable qui reflète l'authenticité et le savoir-faire artisanal de campagne de communication, tout en générant du buzz et en fidélisant une première communauté de clients.</p>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-tasks"></i> Ce que j'ai fait</h2>
+      <ul>
+        <li><strong>Stratégie événementielle sur 7 jours</strong> : Élaboration d'un programme détaillé jour par jour avec des animations et activités variées</li>
+        <li><strong>Popup store au Marais (Paris)</strong> : Sélection et négociation du lieu à la Galerie Saint-Joseph (surface de 450 à 1100m²)</li>
+        <li><strong>Invitations personnalisées</strong> : Création d'une stratégie d'invitation pour les clients VIP et les influenceurs</li>
+        <li><strong>Relations influenceurs</strong> : Ciblage et contact de 3 influenceuses majeures (Caroline Receveur, Emilie Brunette, Adeline Rapon)</li>
+        <li><strong>Plan média & posts Instagram</strong> : Élaboration du calendrier éditorial et création des visuels</li>
+        <li><strong>Budget prévisionnel</strong> : Établissement d'un budget détaillé de 16 050€</li>
+        <li><strong>Définition des KPIs</strong> : Mise en place d'indicateurs de performance pour mesurer le succès</li>
+      </ul>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-chart-pie"></i> Budget prévisionnel détaillé (16 050€)</h2>
+      <div class="budget-breakdown">
+        <div class="budget-item"><span><i class="fas fa-store"></i> Location pop-up store (7j)</span><span>5 000€</span></div>
+        <div class="budget-item"><span><i class="fas fa-users"></i> Influenceurs & sponsoring</span><span>4 000€</span></div>
+        <div class="budget-item"><span><i class="fas fa-ad"></i> Publicités réseaux sociaux</span><span>3 000€</span></div>
+        <div class="budget-item"><span><i class="fas fa-palette"></i> Décoration & merchandising</span><span>2 500€</span></div>
+        <div class="budget-item"><span><i class="fas fa-envelope"></i> Relations presse & invitations</span><span>1 000€</span></div>
+        <div class="budget-item"><span><i class="fas fa-box"></i> Goodies & cadeaux clients</span><span>550€</span></div>
+        <div class="budget-item" style="font-weight: bold; border-top: 2px solid var(--neon-red); margin-top: 0.5rem; padding-top: 1rem;"><span>TOTAL</span><span>16 050€</span></div>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-star"></i> Influenceurs partenaires</h2>
+      <div class="influencer-list">
+        <span class="influencer-badge"><i class="fab fa-instagram"></i> Caroline Receveur</span>
+        <span class="influencer-badge"><i class="fab fa-instagram"></i> Emilie Brunette</span>
+        <span class="influencer-badge"><i class="fab fa-instagram"></i> Adeline Rapon</span>
+      </div>
+      <p style="margin-top: 1rem;">Stratégie d'invitation personnalisée avec envoi de coffrets cadeaux campagne de communication, organisation d'une journée VIP exclusive et création de contenus sponsorisés sur les réseaux sociaux.</p>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-chart-line"></i> KPIs définis</h2>
+      <div class="kpi-grid">
+        <div class="kpi-card"><div class="kpi-value">1000+</div><div>Visiteurs pop-up store</div></div>
+        <div class="kpi-card"><div class="kpi-value">5000+</div><div>Nouveaux abonnés Instagram</div></div>
+        <div class="kpi-card"><div class="kpi-value">20%</div><div>Taux de conversion</div></div>
+        <div class="kpi-card"><div class="kpi-value">15+</div><div>Articles de presse</div></div>
+        <div class="kpi-card"><div class="kpi-value">10k+</div><div>Reach organique</div></div>
+        <div class="kpi-card"><div class="kpi-value">4.8/5</div><div>Satisfaction client</div></div>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-tools"></i> Outils utilisés</h2>
+      <div class="detail-tags">
+        <span><i class="fab fa-canva"></i> Canva</span>
+        <span><i class="fas fa-robot"></i> ChatGPT</span>
+        <span><i class="fab fa-pinterest"></i> Pinterest</span>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-graduation-cap"></i> Enseignements clés</h2>
+      <p>Ce projet m'a permis de maîtriser l'organisation d'un événement de A à Z, de la conception stratégique à l'exécution opérationnelle. J'ai développé des compétences en gestion de budget, négociation avec les prestataires, et relations presse/influenceurs. La coordination d'une équipe et la gestion des imprévus m'ont également apporté une grande agilité professionnelle.</p>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-images"></i> Galerie</h2>
+      <div class="gallery-grid">
+        <a href="images/projets/campagne de communication/prediction.png" target="_blank"><img src="images/projets/campagne de communication/prediction.png" alt="Popup store campagne de communication" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Popup+Store+campagne de communication'"></a>
+        <a href="images/projets/campagne de communication/programme.png" target="_blank"><img src="images/projets/campagne de communication/programme.png" alt="Invitations personnalisées" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Invit%C3%A9s+VIP'"></a>
+        <a href="images/projets/campagne de communication/predi_budget.png" target="_blank"><img src="images/projets/campagne de communication/predi_budget.png" alt="Collection campagne de communication" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Collection+Bijoux'"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer data-reveal>
+  <p >Cecilia Ahondjon</p>
+</footer>
+
+<script>
+  // // Menu mobile
+  // const burger = document.querySelector(".burger");
+  // const navLinksMobile = document.querySelector(".nav-links");
+  // if(burger) {
+  //   burger.addEventListener("click", () => {
+  //     navLinksMobile.classList.toggle("open");
+  //   });
+  // }
+
+  // Redirection vers la page projets sans rechargement
+  const backBtn = document.getElementById("backToProjectsBtn");
+  if(backBtn) {
+    backBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      // Rediriger vers index.html avec un paramètre pour activer la page projets
+      window.location.href = "index.html?page=projects";
+    });
+  }
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

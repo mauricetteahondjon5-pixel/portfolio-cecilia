@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page Gaming | Cecilia Ahondjon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .detail-page {
+      padding-top: 100px;
+      min-height: 100vh;
+      background: radial-gradient(circle at 20% 30%, #0a0a0a, #000000);
+    }
+    .detail-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    .back-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,26,26,0.2);
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border-radius: 40px;
+      text-decoration: none;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,26,26,0.4);
+      transition: all 0.3s;
+      font-weight: 500;
+    }
+    .back-home-btn:hover {
+      background: var(--neon-red);
+      color: black;
+      transform: translateX(-5px);
+    }
+    .detail-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+      background: rgba(10,10,15,0.6);
+      border-radius: 40px;
+      padding: 2rem;
+      border: 1px solid rgba(255,26,26,0.3);
+      backdrop-filter: blur(10px);
+    }
+    .detail-hero img {
+      width: 100%;
+      border-radius: 30px;
+      object-fit: cover;
+      border: 2px solid var(--neon-red);
+      box-shadow: 0 0 30px rgba(255,26,26,0.3);
+    }
+    .detail-title h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .detail-title h1 i {
+      color: var(--neon-red);
+      margin-right: 10px;
+    }
+    .detail-title p {
+      color: #ccc;
+      line-height: 1.6;
+    }
+    .detail-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1.5rem 0;
+    }
+    .detail-tags span {
+      background: rgba(255,26,26,0.2);
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      border: 1px solid rgba(255,26,26,0.4);
+    }
+    .detail-section {
+      background: rgba(10,10,15,0.5);
+      border-radius: 30px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,26,26,0.2);
+      transition: transform 0.3s;
+    }
+    .detail-section:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255,26,26,0.5);
+    }
+    .detail-section h2 {
+      color: var(--neon-red);
+      margin-bottom: 1.5rem;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .detail-section ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .detail-section li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+      color: #ddd;
+    }
+    .detail-section li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--neon-red);
+    }
+    .stats-detail {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .stat-detail-card {
+      background: linear-gradient(135deg, rgba(255,26,26,0.15), rgba(0,0,0,0.5));
+      border-radius: 20px;
+      padding: 1.5rem;
+      text-align: center;
+      border: 1px solid rgba(255,26,26,0.3);
+      transition: all 0.3s;
+    }
+    .stat-detail-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--neon-red);
+    }
+    .stat-detail-card .stat-number {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--neon-red);
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .feature-card {
+      background: rgba(0,0,0,0.4);
+      padding: 1rem;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .feature-card i {
+      font-size: 1.5rem;
+      color: var(--neon-red);
+    }
+    .preview-container {
+      background: rgba(0,0,0,0.6);
+      border-radius: 20px;
+      padding: 1.5rem;
+      margin-top: 1rem;
+      text-align: center;
+    }
+    .preview-img {
+      max-width: 100%;
+      border-radius: 15px;
+      border: 1px solid rgba(255,26,26,0.3);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 20px;
+      border: 1px solid rgba(255,26,26,0.3);
+      transition: all 0.3s;
+    }
+    @media (max-width: 900px) {
+      .stats-detail {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 768px) {
+      .detail-hero {
+        grid-template-columns: 1fr;
+      }
+      .stats-detail {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">CECILIA<span class="logo-accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#about">À propos</a></li>
+      <li><a href="index.html#skills">Compétences</a></li>
+      <li><a href="index.html#projects">Projets</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="detail-page">
+  <div class="detail-container">
+    <a href="javascript:void(0)" class="back-home-btn" id="backToProjectsBtn">
+  <i class="fas fa-arrow-left"></i> Retour aux projets
+</a>
+
+    <div class="detail-hero">
+      <img src="images/projets/figma/figma.jpg" alt="Landing Page Gaming" onerror="this.src='https://placehold.co/600x400/1a1a1a/ff1a1a?text=Gaming+Landing+Page'">
+      <div class="detail-title">
+        <h1><i class="fas fa-laptop"></i> Maquette UX/UI – Application Web</h1>
+        <p>Conception d'une interface utilisateur moderne et intuitive mettant l'accent sur l'experience utilisateur, l'ergonomie et la navigation fluide.</p>
+        <div class="detail-tags">
+          <span><i class="fab fa-figma"></i> Figma</span>
+          <span><i class="fas fa-desktop"></i> Desktop</span>
+          <span><i class="fas fa-palette"></i> UI Design</span>
+          <span><i class="fas fa-cards"></i> Cards UX</span>
+        </div>
+      </div>
+    </div>
+
+
+
+    <div class="detail-section">
+      <h2><i class="fas fa-info-circle"></i> Contexte du projet</h2>
+      <p>Projet de design d'interface (UI) axé sur l'univers du jeu vidéo. L'objectif était de concevoir une Landing Page sur ordinateur (Desktop) reprenant l'identité visuelle sombre, dynamique et immersive propre aux plateformes de l'éditeur Riot Games (League of Legends, Valorant).</p>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-tasks"></i> Ce que j'ai fait</h2>
+      <ul>
+        <li><strong>UI Design thématique complet</strong> : Conception d'une identité visuelle sombre et contrastée pour immerger l'utilisateur</li>
+        <li><strong>Architecture de la page</strong> : Structuration de la hiérarchie visuelle pour guider naturellement le regard vers le menu et les contenus majeurs</li>
+        <li><strong>Composants graphiques</strong> : Création et intégration d'éléments visuels cohérents avec l'univers gaming</li>
+        <li><strong>Galerie de cartes interactives (Cards UX)</strong> : Conception de cartes dynamiques pour présenter les actualités et les produits dérivés</li>
+        <li><strong>Typographies percutantes</strong> : Sélection et mise en œuvre de polices impactantes correspondant à l'identité de marque</li>
+      </ul>
+    </div>
+
+
+
+
+
+    <div class="detail-section">
+      <h2><i class="fas fa-tools"></i> Outils utilisés</h2>
+      <div class="detail-tags">
+        <span><i class="fab fa-figma"></i> Figma</span>
+        <span><i class="fas fa-pen-fancy"></i> Design Interface UI</span>
+      </div>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-graduation-cap"></i> Enseignements clés</h2>
+      <p>Ce projet m'a permis de maîtriser Figma et les principes avancés du UI Design. J'ai appris à créer une identité visuelle cohérente et immersive, à structurer l'architecture d'une landing page pour guider l'utilisateur, et à concevoir des composants interactifs (cartes UX) qui améliorent l'expérience utilisateur. La création d'une ambiance gaming m'a également sensibilisée à l'importance de l'émotion dans le design.</p>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-images"></i> Aperçu du design</h2>
+      <div class="gallery-grid">
+        <a href="images/projets/figma/insta.png" target="_blank"><img src="images/projets/figma/insta.png" alt="Hero section" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Hero+Section'"></a>
+        <a href="images/projets/figma/RIOT.png" target="_blank"><img src="images/projets/figma/RIOT.png" alt="Cartes interactives" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Cards+UX'"></a>
+
+      </div>
+    </div>
+        <div class="detail-section">
+      <h2><i class="fas fa-tasks"></i> Ce que j'ai fait</h2>
+      <ul>
+        <li><strong>Maquettage · Expérience Utilisateur (UX) · Interface Graphique (UI)</strong> : Réalisation des recherches utilisateurs (user personas, parcours de navigation) et conception des premiers schémas fonctionnels (wireframes). Création complète de l'identité visuelle de l'interface : définition du design system (composants réutilisables, boutons, typographies, charte colorimétrique). Maquettage haute fidélité de tous les écrans clés sur Figma et mise en place d'un prototype interactif animé pour simuler l'expérience réelle de navigation (transitions, clics, menus déroulants).
+</li>
+        
+      </ul>
+    </div>
+    <div class="detail-section">
+      <h2><i class="fas fa-images"></i> Aperçu du design</h2>
+      <div class="gallery-grid">
+        <a href="images/projets/figma/table.png" target="_blank"><img src="images/projets/figma/table.png" alt="Hero section" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Hero+Section'"></a>
+        <a href="images/projets/figma/hori.png" target="_blank"><img src="images/projets/figma/hori.png" alt="Cartes interactives" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Cards+UX'"></a>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<footer data-reveal>
+  <p >Cecilia Ahondjon</p>
+</footer>
+
+<script>
+  // // Menu mobile
+  // const burger = document.querySelector(".burger");
+  // const navLinksMobile = document.querySelector(".nav-links");
+  // if(burger) {
+  //   burger.addEventListener("click", () => {
+  //     navLinksMobile.classList.toggle("open");
+  //   });
+  // }
+
+  // Redirection vers la page projets sans rechargement
+  const backBtn = document.getElementById("backToProjectsBtn");
+  if(backBtn) {
+    backBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      // Rediriger vers index.html avec un paramètre pour activer la page projets
+      window.location.href = "index.html?page=projects";
+    });
+  }
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

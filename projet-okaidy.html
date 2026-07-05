@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audit SEO Okaïdi | Cecilia Ahondjon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .detail-page {
+      padding-top: 100px;
+      min-height: 100vh;
+      background: radial-gradient(circle at 20% 30%, #0a0a0a, #000000);
+    }
+    .detail-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    .back-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,26,26,0.2);
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border-radius: 40px;
+      text-decoration: none;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,26,26,0.4);
+      transition: all 0.3s;
+      font-weight: 500;
+    }
+    .back-home-btn:hover {
+      background: var(--neon-red);
+      color: black;
+      transform: translateX(-5px);
+    }
+    .detail-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+      background: rgba(10,10,15,0.6);
+      border-radius: 40px;
+      padding: 2rem;
+      border: 1px solid rgba(255,26,26,0.3);
+      backdrop-filter: blur(10px);
+    }
+    .detail-hero img {
+      width: 100%;
+      border-radius: 30px;
+      object-fit: cover;
+      border: 2px solid var(--neon-red);
+      box-shadow: 0 0 30px rgba(255,26,26,0.3);
+    }
+    .detail-title h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .detail-title h1 i {
+      color: var(--neon-red);
+      margin-right: 10px;
+    }
+    .detail-title p {
+      color: #ccc;
+      line-height: 1.6;
+    }
+    .detail-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1.5rem 0;
+    }
+    .detail-tags span {
+      background: rgba(255,26,26,0.2);
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      border: 1px solid rgba(255,26,26,0.4);
+    }
+    .detail-section {
+      background: rgba(10,10,15,0.5);
+      border-radius: 30px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,26,26,0.2);
+      transition: transform 0.3s;
+    }
+    .detail-section:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255,26,26,0.5);
+    }
+    .detail-section h2 {
+      color: var(--neon-red);
+      margin-bottom: 1.5rem;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .detail-section ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .detail-section li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+      color: #ddd;
+    }
+    .detail-section li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--neon-red);
+    }
+    .stats-detail {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .stat-detail-card {
+      background: linear-gradient(135deg, rgba(255,26,26,0.15), rgba(0,0,0,0.5));
+      border-radius: 20px;
+      padding: 1.5rem;
+      text-align: center;
+      border: 1px solid rgba(255,26,26,0.3);
+      transition: all 0.3s;
+    }
+    .stat-detail-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--neon-red);
+    }
+    .stat-detail-card .stat-number {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--neon-red);
+    }
+    .seo-check {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+    .seo-item {
+      background: rgba(0,0,0,0.4);
+      padding: 0.8rem;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .seo-item i {
+      color: var(--neon-red);
+      font-size: 1.2rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 20px;
+      border: 1px solid rgba(255,26,26,0.3);
+      transition: all 0.3s;
+    }
+    @media (max-width: 900px) {
+      .stats-detail {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .seo-check {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 768px) {
+      .detail-hero {
+        grid-template-columns: 1fr;
+      }
+      .stats-detail {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">CECILIA<span class="logo-accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#about">À propos</a></li>
+      <li><a href="index.html#skills">Compétences</a></li>
+      <li><a href="index.html#projects">Projets</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<div class="detail-page">
+  <div class="detail-container">
+    <a href="javascript:void(0)" class="back-home-btn" id="backToProjectsBtn">
+  <i class="fas fa-arrow-left"></i> Retour aux projets
+</a>
+
+    <div class="detail-hero">
+      <img src="images/projets/okaidi/seo.jpg" alt="Audit SEO Okaïdi" onerror="this.src='https://placehold.co/600x400/1a1a1a/ff1a1a?text=SEO+Audit+Oka%C3%AFdi'">
+      <div class="detail-title">
+        <h1><i class="fas fa-search"></i> Audit SEO Okaïdi</h1>
+        <p>Diagnostic complet des performances de référencement naturel du site e-commerce leader de la mode enfantine.</p>
+        <div class="detail-tags">
+          <span><i class="fas fa-chart-line"></i> SEO technique</span>
+          <span><i class="fas fa-robot"></i> Screaming Frog</span>
+          <span><i class="fas fa-store"></i> E-commerce</span>
+          <span><i class="fas fa-file-alt"></i> Rapport stratégique</span>
+        </div>
+      </div>
+    </div>
+
+    
+
+    <div class="detail-section">
+      <h2><i class="fas fa-info-circle"></i> Contexte du projet</h2>
+      <p>Projet technique d'optimisation pour les moteurs de recherche axé sur le secteur de l'e-commerce. L'objectif était de réaliser un diagnostic complet des performances de référencement naturel (SEO) du site historique de vêtements pour enfants <strong>Okaïdi</strong> afin d'identifier les freins techniques à sa visibilité sur Google.</p>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-tasks"></i> Ce que j'ai fait</h2>
+      <ul>
+        <li><strong>Analyse de la structure technique</strong> : Configuration des fichiers d'indexation (robots.txt, sitemap XML)</li>
+        <li><strong>Vérification de la sécurité</strong> : Contrôle du certificat SSL et des redirections HTTPS</li>
+        <li><strong>Balisage sémantique</strong> : Analyse des balises title, meta descriptions et hiérarchie des titres Hn</li>
+        <li><strong>Optimisation des images</strong> : Contrôle des balises ALT et du poids des images</li>
+        <li><strong>Données structurées</strong> : Vérification de la présence de rich snippets (produits, avis)</li>
+        <li><strong>Rapport stratégique</strong> : Rédaction de recommandations opérationnelles priorisées</li>
+      </ul>
+    </div>
+
+    
+
+   
+
+    <div class="detail-section">
+      <h2><i class="fas fa-tools"></i> Outils utilisés</h2>
+      <div class="detail-tags">
+        <span><i class="fas fa-robot"></i> Screaming Frog</span>
+        <span><i class="fas fa-globe"></i> Wappalyzer</span>
+        <span> Outils d'audit SEO
+        </span>
+      </div>
+    </div>
+
+    
+
+    <div class="detail-section">
+      <h2><i class="fas fa-graduation-cap"></i> Enseignements clés</h2>
+      <p>Ce projet m'a permis de maîtriser les outils d'audit SEO comme Screaming Frog et Google Search Console. J'ai compris l'importance d'une approche méthodique pour analyser un site e-commerce et prioriser les actions à fort impact. La rédaction d'un rapport stratégique m'a également appris à vulgariser des concepts techniques pour des interlocuteurs non-experts.</p>
+    </div>
+
+    <div class="detail-section">
+      <h2><i class="fas fa-images"></i> Galerie</h2>
+      <div class="gallery-grid">
+        <a href="images/projets/okaidi/oka 2.png" target="_blank"><img src="images/projets/okaidi/oka 2.png" alt="Analyse Screaming Frog" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Screaming+Frog+Audit'"></a>
+        <a href="images/projets/okaidi/OKA3.png" target="_blank"><img src="images/projets/okaidi/OKA3.png" alt="Analyse balises meta" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Meta+Tags+Analysis'"></a>
+        <a href="images/projets/okaidi/OKA4.png" target="_blank"><img src="images/projets/okaidi/OKA4.png" alt="Rapport SEO" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Rapport+SEO'"></a>
+        <a href="images/projets/okaidi/oka.png" target="_blank"><img src="images/projets/okaidi/oka.png" alt="Projet Okaidy" onerror="this.src='https://placehold.co/400x300/1a1a1a/ff1a1a?text=Rapport+SEO'"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer data-reveal>
+  <p >Cecilia Ahondjon</p>
+</footer>
+
+<script>
+  // // Menu mobile
+  // const burger = document.querySelector(".burger");
+  // const navLinksMobile = document.querySelector(".nav-links");
+  // if(burger) {
+  //   burger.addEventListener("click", () => {
+  //     navLinksMobile.classList.toggle("open");
+  //   });
+  // }
+
+  // Redirection vers la page projets sans rechargement
+  const backBtn = document.getElementById("backToProjectsBtn");
+  if(backBtn) {
+    backBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      // Rediriger vers index.html avec un paramètre pour activer la page projets
+      window.location.href = "index.html?page=projects";
+    });
+  }
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

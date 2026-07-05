@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Cecilia Ahondjon | Portfolio Marketing Digital</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Favicon "CA" rouge néon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a1a1a'/><text x='50' y='68' font-family='Inter, Arial' font-size='50' font-weight='800' text-anchor='middle' fill='%23ff1a1a'>CA</text></svg>">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo"><a href="/index.html" class="links-name">CECILIA</a><span class="logo-accent">.</span></div>
+    <ul class="nav-links">
+      <li><a data-nav="home"><i class="fas fa-home"></i> Accueil</a></li>
+      <li><a data-nav="about"><i class="fas fa-user"></i> À propos</a></li>
+      <li><a data-nav="skills"><i class="fas fa-code"></i> Compétences</a></li>
+      <li><a data-nav="projects"><i class="fas fa-folder-open"></i> Projets</a></li>
+      <li><a data-nav="contact"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+
+<!-- PAGE ACCUEIL (HOME) -->
+<div id="home-page" class="page active-page">
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-text" data-reveal="left">
+        <div class="hero-badge"><i class="fas fa-star-of-life"></i> Portfolio 2026</div>
+        <h1 class="name">Ahondjon <span class="neon-text">Cecilia</span></h1>
+        <div class="hero-tagline">
+          <span class="typed-text"></span>
+        </div>
+        <p style="margin-bottom: 10px; font-weight: bold;">Recherche une alternance 2026 rythme 1 jour école | 4 jours entreprise</p>
+        <p class="hero-description">Passionnée par la création de contenus, le branding et les stratégies digitales, je développe des projets mêlant communication, social media, UX/UI et marketing digital.</p>
+        <div class="btn-group">
+          <button class="btn btn-primary" id="showCvBtn"><i class="fas fa-file-alt"></i> Voir mon CV</button>
+          <button class="btn btn-outline" data-nav="contact"><i class="fas fa-paper-plane"></i> Me contacter</button>
+          <button class="btn btn-outline" data-nav="projects" id="seeProjectsBtn"><i class="fas fa-folder-open"></i> Voir mes projets</button>
+        </div>
+
+
+      </div>
+      <div class="hero-image" data-reveal="right">
+        <div class="image-wrapper">
+          <div class="image-glow"></div>
+          <img src="images/hero.png" alt="Cecilia Ahondjon" class="profile-img" id="profileImg">
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- PAGE À PROPOS -->
+<div id="about-page" class="page">
+  <section data-reveal>
+    <h2 class="section-title">À propos</h2>
+
+    <!-- Introduction - Citation / Accroche -->
+    <div class="about-intro glass-card" data-reveal>
+      <div class="about-quote">
+        <i class="fas fa-quote-left"></i>
+        <p>Je me suis lancée dans le marketing digital à Paris avec une seule conviction : la communication peut vraiment changer les choses.</p>
+        <i class="fas fa-quote-right"></i>
+      </div>
+      <div class="about-mission">
+        <p>Aujourd'hui étudiante en Bachelor Marketing Digital E-Business à l'ECITV, je suis quelqu'un qui aime autant analyser les données (audit SEO, enquêtes quantitatives) que créer des visuels qui claquent (Photoshop, Canva, CapCut). Je trouve ça excitant de pouvoir passer d'une stratégie événementielle à un montage vidéo dans la même journée.</p>
+        <p class="about-passion">Ce qui me passionne vraiment ? Travailler sur des projets qui ont du sens, des marques qui ont une histoire à raconter, des missions qui vont au-delà du simple "faire joli". J'aime imaginer des concepts innovants et accompagner les marques dans le développement de leur visibilité en ligne.</p>
+      </div>
+    </div>
+
+    <!-- Grille principale : Parcours + Expériences -->
+    <div class="about-grid" data-reveal>
+      <!-- Colonne gauche : Formation -->
+      <div class="about-col">
+        <div class="section-subtitle-left">
+          <i class="fas fa-graduation-cap"></i>
+          <h3>Mon Parcours</h3>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2025 - Présent</div>
+              <h4>Bachelor Marketing Digital</h4>
+              <p class="timeline-school">ECITV (Paris)</p>
+              <p class="timeline-desc">Apprentissage opérationnel du marketing digital, de la création de contenu (vidéo, graphisme), du SEO, et de la stratégie de communication multicanale.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2024 - 2025</div>
+              <h4>1ère année Bachelor Gestion & Commerce</h4>
+              <p class="timeline-school">ESG (aix-en-provence)</p>
+              <p class="timeline-desc">Acquisition des fondamentaux du commerce, de la relation client, de la négociation et de la rigueur de gestion administrative et financière.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Colonne droite : Expériences -->
+      <div class="about-col">
+        <div class="section-subtitle-left">
+          <i class="fas fa-briefcase"></i>
+          <h3>Expériences</h3>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Avril 2026 - juin 2026</div>
+              <h4>Stagiaire Polyvalente</h4>
+              <p class="timeline-school">Carrefour</p>
+              <ul class="timeline-list">
+                <li>Accueil et conseil client</li>
+                <li>Mise en rayon et facing</li>
+                <li>Gestion du rayon snacking</li>
+                <li>Respect des DLC et rotation FIFO</li>
+                <li>Encaissement</li>
+                <li>Travail en équipe</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Janvier 2024 - Avril 2024</div>
+              <h4>Assistante Comptable</h4>
+              <p class="timeline-school">Formaid Conseil</p>
+              <ul class="timeline-list">
+                <li>Suivi d'activité via reportings</li>
+                <li>Organisation de documents administratifs</li>
+                <li>Gestion documentaire</li>
+                <li>Travail collaboratif</li>
+                <li>Développement d'un esprit analytique</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Langues + Passions en bas -->
+    <div class="about-footer-grid" data-reveal>
+      <div class="languages-card">
+        <h3><i class="fas fa-language"></i> Langues</h3>
+        <div class="language-item">
+          <span class="lang-name">Français</span>
+          <span class="lang-level">Langue maternelle</span>
+        </div>
+        <div class="language-item">
+          <span class="lang-name">Anglais</span>
+          <span class="lang-level">Notions</span>
+        </div>
+        <div class="language-item">
+          <span class="lang-name">Espagnol</span>
+          <span class="lang-level">Débutant</span>
+        </div>
+      </div>
+
+      <div class="passions-card">
+        <h3><i class="fas fa-heart"></i> Passions & centres d'intérêt</h3>
+        <div class="passions-grid">
+          <span class="passion-tag"><i class="fab fa-instagram"></i> Marketing digital & réseaux sociaux</span>
+          <span class="passion-tag"><i class="fas fa-pen-fancy"></i> Création de contenus</span>
+          <span class="passion-tag"><i class="fas fa-trademark"></i> Branding & communication</span>
+          <span class="passion-tag"><i class="fas fa-female"></i> Beauté, mode & tendances</span>
+          <span class="passion-tag"><i class="fas fa-plane"></i> Voyages & découverte culturelle</span>
+          <span class="passion-tag"><i class="fas fa-camera"></i> Photographie</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Coordonnées rapides -->
+    <div class="contact-quick glass-card" data-reveal>
+      <div class="contact-quick-grid">
+        <div><i class="fas fa-map-marker-alt"></i> Boissy-Saint-Léger (94)</div>
+        <div><i class="fas fa-calendar-alt"></i> Rythme 1j école / 4j entreprise</div>
+        <div><i class="fas fa-envelope"></i> mauricetteahondjon5@gmail.com</div>
+        <div><i class="fas fa-phone"></i> 07 59 64 91 15</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE COMPÉTENCES -->
+<div id="skills-page" class="page">
+  <section data-reveal>
+    <h2 class="section-title">Compétences</h2>
+
+    <!-- ===== COMPÉTENCES DIGITALES ===== -->
+    <p class="section-subtitle"><i class="fas fa-laptop-code"></i> Compétences digitales</p>
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-bullseye"></i> Stratégie digitale</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+        <span>Définition de roadmaps, objectifs et actions de conversion</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-pen-fancy"></i> Création de contenus & storytelling</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="92"></div></div>
+        <span>Rédaction, narration de marque et formats créatifs</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-envelope"></i> Newsletter marketing</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+        <span>Stratégies d'emailing, segmentation et campagnes engageantes</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-users"></i> Community management</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+        <span>Animation d'audiences, calendrier éditorial et réactivité</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-search"></i> Référencement SEO</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="86"></div></div>
+        <span>Audit, optimisation on-page et performance organique</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-chart-line"></i> Analyse de marché & benchmark</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+        <span>Études concurrentielles et insights pour les décisions</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-paintbrush"></i> UX/UI Design sur Figma</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="84"></div></div>
+        <span>Maquettes, wireframes et expérience utilisateur</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-palette"></i> Communication visuelle</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+        <span>Création d'identités visuelles et chartes graphiques</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-file-alt"></i> Création de supports digitaux</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+        <span>Présentations, flyers, bannières et documents interactifs</span>
+      </div>
+    </div>
+
+    <!-- ===== OUTILS & TECHNOLOGIES ===== -->
+    <p class="section-subtitle"><i class="fas fa-tools"></i> Outils & technologies</p>
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fab fa-canva"></i> Canva</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="95"></div></div>
+        <span>Création de visuels et supports digitaux</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fab fa-figma"></i> Figma</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="94"></div></div>
+        <span>UI/UX, prototypage et maquettage</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fab fa-adobe"></i> Photoshop</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="92"></div></div>
+        <span>Retouches, montages et visuels pro</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fab fa-adobe"></i> Illustrator</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+        <span>Création vectorielle, logos et illustrations</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fab fa-adobe"></i> InDesign</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+        <span>Mise en page, catalogues et publications</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fab fa-adobe"></i> Premiere Pro</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+        <span>Montage vidéo et post-production</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-video"></i> CapCut</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+        <span>Montage vidéo rapide pour réseaux sociaux</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-robot"></i> ChatGPT / Gemini / Claude</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+        <span>IA pour la rédaction, l'idéation et l'optimisation</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-film"></i> Runway</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="72"></div></div>
+        <span>Création vidéo et effets par intelligence artificielle</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-spider"></i> Screaming Frog</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+        <span>Audit SEO technique et analyse de sites</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fab fa-wordpress"></i> WordPress</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+        <span>Création et gestion de sites web</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-cloud"></i> Google Workspace</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+        <span>Gestion documentaire, collaborateurs et outils bureautiques</span>
+      </div>
+    </div>
+
+    <!-- ===== SOFT SKILLS ===== -->
+    <p class="section-subtitle"><i class="fas fa-heart"></i> Soft Skills</p>
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-clipboard-list"></i> Rigueur et organisation</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="96"></div></div>
+        <span>Structure, planning et suivi rigoureux</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-lightbulb"></i> Créativité et Storytelling</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="94"></div></div>
+        <span>Capacité à créer des messages mémorables</span>
+      </div>
+      <div class="skill-card" data-reveal>
+        <div class="skill-header"><i class="fas fa-handshake"></i> Esprit d'équipe</div>
+        <div class="skill-bar"><div class="skill-progress" data-width="92"></div></div>
+        <span>Collaboration et entraide au quotidien</span>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE PROJETS - 3 CARTES PAR LIGNE AVEC RÉSUMÉ AU HOVER -->
+<div id="projects-page" class="page">
+  <section data-reveal>
+    <h2 class="section-title">Mes Projets</h2>
+    <div class="projects-grid projects-grid-3cols">
+
+      <!-- Projet 1 - Audit SEO Okaïdi -->
+      <div class="project-card" data-project-id="okaidy">
+        <div class="project-image-wrapper">
+          <img src="images/projets/okaidi/seo.jpg" alt="Audit SEO Okaïdi">
+          <div class="project-hover-overlay">
+            <div class="project-summary">
+              <i class="fas fa-search"></i>
+              <h4>Audit SEO Okaïdi</h4>
+              <p>Audit technique complet avec Screaming Frog, analyse des balises meta et recommandations d'optimisation.</p>
+              <div class="project-tags">
+                <span>SEO</span>
+                <span>Screaming Frog</span>
+                <span>Audit</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3><i class="fas fa-search"></i> Audit SEO Okaïdi</h3>
+          <p>Audit technique & optimisation</p>
+          <button class="view-details-btn" data-project="okaidy"><i class="fas fa-eye"></i> Voir le projet</button>
+        </div>
+      </div>
+
+      <!-- Projet 2 - maquette -->
+      <div class="project-card" data-project-id="maquette">
+        <div class="project-image-wrapper">
+          <img src="images/projets/figma/figma.jpg" alt="Refonte Fenty Beauty">
+          <div class="project-hover-overlay">
+            <div class="project-summary">
+              <i class="fas fa-paintbrush"></i>
+              <h4>maquette</h4>
+              <p>Conception Figma d'une expérience inclusive, prompt engineering, vidéo IA avec Runway ML.</p>
+              <div class="project-tags">
+                <span>UX/UI</span>
+                <span>Figma</span>
+                <span>IA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3><i class="fas fa-paintbrush"></i> maquette ux/ui</h3>
+          <p>Design inclusif & innovation</p>
+          <button class="view-details-btn" data-project="maquette"><i class="fas fa-eye"></i> Voir le projet</button>
+        </div>
+      </div>
+
+      <!-- Projet 3 - Campagne MAJA -->
+      <div class="project-card" data-project-id="maja">
+        <div class="project-image-wrapper">
+          <img src="images/projets/campagne de communication/reseaux.jpg" alt="Campagne MAJA">
+          <div class="project-hover-overlay">
+            <div class="project-summary">
+              <i class="fas fa-calendar-check"></i>
+              <h4>Lancement MAJA</h4>
+              <p>Stratégie événementielle avec budget 16 050€, pop-up store, campagne influenceurs et KPIs.</p>
+              <div class="project-tags">
+                <span>Événementiel</span>
+                <span>Marketing</span>
+                <span>Budget</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3><i class="fas fa-calendar-check"></i> Lancement MAJA</h3>
+          <p>Campagne événementielle</p>
+          <button class="view-details-btn" data-project="maja"><i class="fas fa-eye"></i> Voir le projet</button>
+        </div>
+      </div>
+
+      <!-- Projet 4 - podcast -->
+      <div class="project-card" data-project-id="podcast">
+        <div class="project-image-wrapper">
+          <img src="images/projets/seminaore video/podcast.jpg" alt="Podcast">
+          <div class="project-hover-overlay">
+            <div class="project-summary">
+              <i class="fas fa-chart-bar"></i>
+              <h4>Enquête mode quantitative</h4>
+              <p>152 répondants, analyse des habitudes de consommation, infographie data et rapport complet.</p>
+              <div class="project-tags">
+                <span>Data</span>
+                <span>Marketing</span>
+                <span>Analyse</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3><i class="fas fa-chart-bar"></i> podcast</h3>
+          <p>Étude de marché & data</p>
+          <button class="view-details-btn" data-project="podcast"><i class="fas fa-eye"></i> Voir le projet</button>
+        </div>
+      </div>
+        <!-- Projet 5 - Mode & RSE -->
+         <div class="project-card" data-project-id="mode">
+          <div class="project-image-wrapper">
+            <img src="images/projets/Mode Vestimentaire (Étude de Marché Globale  Data  RSE)/Industry Landscape.png"
+              alt="Étude mode & RSE">
+            <div class="project-hover-overlay">
+              <div class="project-summary">
+                <i class="fas fa-chart-pie"></i>
+                <h4>Étude mode, data & RSE</h4>
+                <p>Analyse des paradoxes de consommation, tris croisés et recommandations pour des marques plus
+                  responsables.</p>
+                <div class="project-tags">
+                  <span>Data</span>
+                  <span>RSE</span>
+                  <span>Étude</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3><i class="fas fa-chart-pie"></i> Mode — Étude de marché & RSE</h3>
+            <p>Analyse qualitative & quantitative</p>
+            <button class="view-details-btn" data-project="mode"><i class="fas fa-eye"></i> Voir le projet</button>
+          </div>
+        </div>
+       <!-- Projet 6 - Sephora -->
+     <div class="project-card" data-project-id="sephora">
+          <div class="project-image-wrapper">
+            <img src="images/projets/sephora ( Stratégie, Analyse & UX)/11.png" alt="Sephora Senior Connect">
+            <div class="project-hover-overlay">
+              <div class="project-summary">
+                <i class="fas fa-user-friends"></i>
+                <h4>Stratégie Marketing & UX</h4>
+                <p>UX inclusive et stratégie de communication pour réconcilier les femmes de plus de 50 ans avec la
+                  beauté connectée.</p>
+                <div class="project-tags">
+                  <span>UX</span>
+                  <span>Stratégie</span>
+                  <span>Analyse</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3><i class="fas fa-user-friends"></i> Stratégie Marketing & UX</h3>
+            <p>Marketing & parcours utilisateur</p>
+            <button class="view-details-btn" data-project="sephora"><i class="fas fa-eye"></i> Voir le projet</button>
+          </div>
+        </div>
+       <!-- Projet 7 - Fenty Beauty -->
+    <div class="project-card" data-project-id="fenty">
+          <div class="project-image-wrapper">
+            <img src="images/projets/IA/9.png" alt="Fenty Beauty innovation digitale">
+            <div class="project-hover-overlay">
+              <div class="project-summary">
+                <i class="fas fa-robot"></i>
+                <h4>Fenty Beauty & IA</h4>
+                <p>Refonte de l'expérience digitale avec un angle inclusif, créatif et axé sur l'engagement community.
+                </p>
+                <div class="project-tags">
+                  <span>IA</span>
+                  <span>UX/UI</span>
+                  <span>Branding</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3><i class="fas fa-robot"></i> Fenty Beauty — Innovation Digitale</h3>
+            <p>Campagne digitale & prompts créatifs</p>
+            <button class="view-details-btn" data-project="fenty"><i class="fas fa-eye"></i> Voir le projet</button>
+          </div>
+        </div>
+       <!-- Projet 8 - ICAN -->
+        <div class="project-card" data-project-id="ican">
+          <div class="project-image-wrapper">
+            <img src="images/projets/ICAN (Direction Artistique  Rétro-Gaming)/12.jpg" alt="ICAN gaming">
+            <div class="project-hover-overlay">
+              <div class="project-summary">
+                <i class="fas fa-gamepad"></i>
+                <h4>ICAN — Audit & Direction artistique</h4>
+                <p>Audit de marque et refonte graphique pour une identité immersive, moderne et adaptée au gaming.</p>
+                <div class="project-tags">
+                  <span>Gaming</span>
+                  <span>Branding</span>
+                  <span>UI/UX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3><i class="fas fa-gamepad"></i> ICAN — Direction artistique gaming</h3>
+            <p>Audit, design & expérience utilisateur</p>
+            <button class="view-details-btn" data-project="ican"><i class="fas fa-eye"></i> Voir le projet</button>
+          </div>
+        </div>
+       <!-- Projet 9 - creatif -->
+            <div class="project-card" data-project-id="creatif">
+          <div class="project-image-wrapper">
+            <img src="images/projets/newsletter et affiche/femme.jpeg" alt="Travaux Créatifs & GraphismeZ">
+            <div class="project-hover-overlay">
+              <div class="project-summary">
+                <i class="fas fa-bolt"></i>
+ <h4>Travaux Créatifs & Graphisme</h4>
+        <p>Conception de supports visuels et concepts publicitaires pour divers secteurs (Food, Immobilier, Confiserie) sur Canva.</p>
+                <div class="project-tags">
+                  <span>Graphisme</span>
+          <span>Canva</span>
+          <span>Print</span>
+          <span>Digital</span>
+                </div>
+              </div>
+            </div>
+          </div>
+         <div class="project-info">
+    <h3><i class="fas fa-palette"></i> Travaux Créatifs & Graphisme</h3>
+    <p>Visuels percutants Print & Digital</p>
+            <button class="view-details-btn" data-project="creatif"><i class="fas fa-eye"></i> Voir le projet</button>
+          </div>
+        </div>
+        
+
+    </div>
+
+    <!-- ===== BOUTON VERS LE DOSSIER DRIVE VIDÉOS ===== -->
+    <div class="video-drive-section" data-reveal style="text-align:center; margin-top:3rem; padding:2rem; background: rgba(255,26,26,0.08); border-radius:20px; border:1px solid rgba(255,26,26,0.2);">
+      <h3 style="color:#ff1a1a; margin-bottom:0.5rem;"><i class="fas fa-video"></i> Mes réalisations vidéo</h3>
+      <p style="color:#aaa; margin-bottom:1.5rem;">Découvrez l'ensemble de mes montages, podcasts, vlogs et projets vidéo</p>
+      <a href="https://drive.google.com/drive/u/0/folders/1Gcxu-fwnKDDni5eeKa4fcgM8IWGOEEdK?hl=fr" 
+         target="_blank" 
+         class="btn btn-primary" 
+         style="background:#ff1a1a; color:#000; padding:14px 40px; font-size:1.1rem; border-radius:50px;">
+        <i class="fas fa-folder-open"></i> Voir toutes mes vidéos sur Drive
+        <i class="fas fa-arrow-right" style="margin-left:8px;"></i>
+      </a>
+    </div>
+
+  </section>
+</div>
+
+
+
+
+
+<!-- PAGE CONTACT -->
+<div id="contact-page" class="page">
+  <section data-reveal>
+    <h2 class="section-title">📬 Contactez-moi</h2>
+
+    <div class="contact-message">
+      <p>
+        Un projet à me proposer, une opportunité d'alternance,
+        ou simplement envie d'échanger sur le digital ?
+        <br><strong>N'hésitez pas à me contacter, je vous répondrai avec plaisir !</strong>
+      </p>
+    </div>
+
+
+    <div class="contact-links">
+      <!-- Email -->
+      <a href="mailto:mauricetteahondjon5@gmail.com" class="contact-card email">
+        <div class="icon-circle">
+          <i class="fas fa-envelope"></i>
+        </div>
+        <div class="card-content">
+          <span class="label">Email</span>
+          <span class="value">mauricetteahondjon5@gmail.com</span>
+        </div>
+        <span class="action-hint"><i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/cecilia-mauricette-ahondjon/" target="_blank" class="contact-card linkedin">
+        <div class="icon-circle">
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+        <div class="card-content">
+          <span class="label">LinkedIn</span>
+          <span class="value">Cecilia Ahondjon</span>
+        </div>
+        <span class="action-hint"><i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <!-- Téléphone - Appel direct -->
+      <a href="tel:+33759649115" class="contact-card phone">
+        <div class="icon-circle">
+          <i class="fas fa-phone-alt"></i>
+        </div>
+        <div class="card-content">
+          <span class="label">Téléphone</span>
+          <span class="value">+33 7 59 64 91 15</span>
+        </div>
+        <span class="action-hint"><i class="fas fa-phone"></i> Appeler</span>
+      </a>
+    </div>
+
+    <div class="contact-footnote">
+      <i class="fas fa-bolt"></i> Cliquez sur un moyen de contact pour interagir directement
+    </div>
+  </section>
+</div>
+
+<footer data-reveal>
+  <p >Cecilia Ahondjon</p>
+</footer>
+
+<!-- MODAL CV -->
+<div id="cvModal" class="modal-cv">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h3 style="color:#ff1a1a; margin-bottom:1rem;"><i class="fas fa-file-pdf"></i> CV - Cecilia Ahondjon</h3>
+    <iframe id="cvIframe" src="" style="width:100%; height:550px; border:none; border-radius:20px; background:#fff;"></iframe>
+    <div class="download-cv-modal" style="margin-top:1.5rem;">
+      <a id="downloadCvLink" href="cv/CV_Cecilia.pdf" download class="btn btn-primary" style="background:#ff1a1a; color:black;"><i class="fas fa-download"></i> Télécharger le CV (PDF)</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
